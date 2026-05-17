@@ -1,17 +1,3 @@
-=== WooCommerce Advanced Discount PRO ===
-Contributors: picudev
-Tags: woocommerce, discount, dynamic pricing, cart discount, coupons, pricing rules
-Requires at least: 5.0
-Tested up to: 6.5
-Requires PHP: 7.4
-Stable tag: 3.1.0
-License: GPLv2 or later
-License URI: https://www.gnu.org/licenses/gpl-2.0.html
-
-A powerful WooCommerce discount engine with advanced rules, role-based discounts, product/category exclusions, minimum thresholds, and dynamic cart messages.
-
-== Description ==
-
 WooCommerce Advanced Discount PRO is a professional discount and dynamic pricing system for WooCommerce.  
 It allows store owners to create flexible discount rules based on cart value, user roles, product exclusions, category exclusions, and more.
 
