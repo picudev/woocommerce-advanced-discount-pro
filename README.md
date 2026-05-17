@@ -39,25 +39,3 @@ Yes. You can set a maximum discount cap.
 = Does it support guest users? =
 Discounts apply only to logged‑in users. You can restrict discounts to specific roles.
 
-== Screenshots ==
-
-1. Admin settings page
-2. Discount applied in cart
-3. Dynamic progress message
-
-== Changelog ==
-
-= 3.1.0 =
-* Initial PRO release
-* Percentage discount
-* Minimum threshold
-* Maximum discount cap
-* Product/category exclusions
-* Role-based restrictions
-* Dynamic progress message
-
-== Upgrade Notice ==
-
-= 3.1.0 =
-Stable initial release.
-
